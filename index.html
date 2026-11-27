@@ -11462,6 +11462,48 @@ function _seedOfflineWithTrishSchedule(){
     toast('✦ Added your Bagged & Unbothered schedule — 18 videos — to the Calendar!');
   }
 }
+// One-time seed: November wrap-up entry for Devil in the Grove (podcast-style
+// intro/middle/outro script), plus matching Review Builder draft.
+function _seedNovWrapupDevilInTheGrove(){
+  if(localStorage.getItem('tbtrish_seeded_novwrapup_devilinthegrove_v1'))return;
+  if(!Array.isArray(customCalEntries))customCalEntries=[];
+  var d=new Date('2026-11-29T12:00');
+  var dayNames=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  var monthNames=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var monthKey=monthNames[d.getMonth()].toLowerCase();
+  var displayDate=dayNames[d.getDay()]+' '+monthNames[d.getMonth()].slice(0,3)+' '+d.getDate();
+  var weekLabel=monthNames[d.getMonth()]+' '+d.getFullYear()+' — Custom';
+  customCalEntries.push({id:'cc_novwrap_devilinthegrove',date:displayDate,sortDate:'2026-11-29',week:weekLabel,month:monthKey,title:'📚 November Wrap-Up: Devil in the Grove',type:'Book Review',notes:'Podcast-style intro/middle/outro — ⭐️⭐️⭐️⭐️ — script saved in Review Builder drafts',custom:true});
+  customCalEntries.sort(function(a,b){return a.sortDate.localeCompare(b.sortDate);});
+  localStorage.setItem('tbtrish_customcal',JSON.stringify(customCalEntries));
+
+  if(!Array.isArray(reviewDrafts))reviewDrafts=[];
+  var draftExists=reviewDrafts.some(function(x){return x.id==='seed-devilinthegrove';});
+  if(!draftExists){
+    reviewDrafts.unshift({
+      id:'seed-devilinthegrove',
+      title:'Devil in the Grove',
+      author:'Gilbert King',
+      genre:'True Crime / Civil Rights History',
+      pages:'',
+      rating:'4',
+      chars:'Thurgood Marshall, the Groveland Four, Sheriff Willis McCall',
+      plot:'In 1949, four Black men are falsely accused in a small Florida town — and Thurgood Marshall, years before the Supreme Court, risks his life to defend them against a sheriff and a county that had already decided they were guilty.',
+      loved:'How openly Sheriff Willis McCall operated — he never had to hide what he was doing, and that\'s the part that sat with me the longest.',
+      surprised:'What it actually cost Marshall and his team just to show up — driving into Klan territory, armed guards outside the houses they stayed in because no hotel would take them.',
+      didnt:'',
+      tw:'racial violence, lynching, police violence, sexual assault (alleged)',
+      perfectfor:'readers who want true crime with real historical weight behind it',
+      hook:'In 1949, four Black men were accused of a crime in a small Florida town. By the time the smoke cleared, a sheriff had shot two of them while they sat handcuffed in the back of his car. Only one of them lived to tell anyone what actually happened.',
+      cta:'Have you read this one? Tell me where it hit you hardest.'
+    });
+    localStorage.setItem('tbtrish_review_drafts',JSON.stringify(reviewDrafts));
+  }
+  localStorage.setItem('tbtrish_seeded_novwrapup_devilinthegrove_v1','1');
+  try{renderCalendar();}catch(e){}
+  try{renderReviewDrafts();}catch(e){}
+  toast('✦ Added your Devil in the Grove November wrap-up to Calendar + Review Builder!');
+}
 function checkCloudStatus(){
   toast('Checking cloud…');
   var localCount=Array.isArray(shelfBooks)?shelfBooks.length:0;
@@ -12053,6 +12095,7 @@ function renderDashboard(){
 document.addEventListener('DOMContentLoaded',function(){
   try{renderDashboard();}catch(e){}
   try{_seedOfflineWithTrishSchedule();}catch(e){}
+  try{_seedNovWrapupDevilInTheGrove();}catch(e){}
 
   // If localStorage is empty, try IndexedDB before starting shelf sync
   if(!shelfBooks||shelfBooks.length===0){
