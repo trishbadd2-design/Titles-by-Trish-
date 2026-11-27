@@ -96,6 +96,38 @@
           "day": "2026-11-20"
         }
       ]
+    },
+    {
+      "week": "2026-11-22",
+      "pins": [
+        {
+          "id": "tp20261122-1",
+          "title": "Dark Christmas Books: Thrillers for the Holiday Season",
+          "board": "Fall & Winter Reading Lists",
+          "type": "Image pin (2:3, 1000×1500) — book list",
+          "image": "Dark Christmas books 🎄🖤 — grid of 5–6 of your favorite holiday thriller covers with twinkle lights",
+          "desc": "Dark Christmas books for thriller lovers: snowy suspense, holiday mysteries and festive psychological thrillers. A winter reading list for when you want cozy with a twist.",
+          "day": "2026-11-23"
+        },
+        {
+          "id": "tp20261122-2",
+          "title": "Books Like Gone Girl for When the Holiday Family Drama Hits",
+          "board": "Books Like Gone Girl",
+          "type": "Image pin (2:3) — book list with text",
+          "image": "Family drama? Read these instead 🍽️🔪 — grid of your favorite domestic thriller covers on a dinner table",
+          "desc": "Books like Gone Girl for the holidays: domestic thrillers, toxic families and unreliable narrators that make your own family dinner look easy. Save this for your holiday TBR.",
+          "day": "2026-11-25"
+        },
+        {
+          "id": "tp20261122-3",
+          "title": "Books With Plot Twists to Binge Over a Long Weekend",
+          "board": "Books With Crazy Plot Twists",
+          "type": "Video pin — reuse your twist-reaction or ranking TikTok (no watermark)",
+          "image": "Long weekend? Binge these twists 🤯 — first frame: you on the couch holding a book, blanket on",
+          "desc": "Books with plot twists to binge over a long weekend: fast-paced thrillers with shocking endings you can finish in one sitting. Perfect for Thanksgiving weekend reading.",
+          "day": "2026-11-27"
+        }
+      ]
     }
   ]
 }
