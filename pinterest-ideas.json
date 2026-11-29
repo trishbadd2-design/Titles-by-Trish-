@@ -128,6 +128,38 @@
           "day": "2026-11-27"
         }
       ]
+    },
+    {
+      "week": "2026-11-29",
+      "pins": [
+        {
+          "id": "tp20261129-1",
+          "title": "Cozy Mystery Books for December: Snowed-In Whodunits",
+          "board": "Mystery & Dark Academia",
+          "type": "Image pin (2:3, 1000×1500) — book list",
+          "image": "Snowed-in mysteries ❄️🔎 — grid of 5–6 of your favorite winter mystery covers with a mug and a candle",
+          "desc": "Cozy mystery books for December: snowed-in whodunits, winter puzzles and atmospheric mysteries to read by the fire. Save this for your holiday reading list.",
+          "day": "2026-11-30"
+        },
+        {
+          "id": "tp20261129-2",
+          "title": "Reading Challenge 2027: How to Plan Your Reading Goals",
+          "board": "Reading Challenges & Tips",
+          "type": "Image pin (2:3) — checklist graphic",
+          "image": "Plan your 2027 reading goals 📚✍🏽 — your notebook or app with a simple goal list: books per month, genres to try, a TBR to clear",
+          "desc": "Reading challenge 2027 ideas: how to set realistic reading goals, plan your TBR and read more books next year. Simple reading goal tips for busy book lovers.",
+          "day": "2026-12-02"
+        },
+        {
+          "id": "tp20261129-3",
+          "title": "Best Psychological Thrillers I Read This Year",
+          "board": "Psychological Thriller Books",
+          "type": "Video pin — reuse your year-end favorites TikTok (no watermark)",
+          "image": "My best thrillers of the year 🖤 — first frame: your top picks stacked with a 2026 sticky note",
+          "desc": "The best psychological thriller books I read this year: twisty, dark and unputdownable picks for your next TBR. Psychological thriller recommendations from a dark BookTok reader.",
+          "day": "2026-12-04"
+        }
+      ]
     }
   ]
 }
