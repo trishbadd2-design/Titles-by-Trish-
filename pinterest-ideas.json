@@ -160,6 +160,38 @@
           "day": "2026-12-04"
         }
       ]
+    },
+    {
+      "week": "2026-12-06",
+      "pins": [
+        {
+          "id": "tp20261206-1",
+          "title": "Snowed-In Thrillers: Books With the Trapped Together Trope",
+          "board": "Book Recs by Trope",
+          "type": "Image pin (2:3, 1000×1500) — book list",
+          "image": "Snowed in with a killer ❄️🔪 — grid of 4–6 of your favorite trapped-together thriller covers on a snowy background",
+          "desc": "Snowed-in thrillers with the trapped together trope: isolated cabins, blizzards and secrets nobody can escape. Book recommendations by trope for winter reading.",
+          "day": "2026-12-07"
+        },
+        {
+          "id": "tp20261206-2",
+          "title": "Books With Plot Twists to Gift a Thriller Lover",
+          "board": "Books With Crazy Plot Twists",
+          "type": "Image pin (2:3) — wrapped books flat lay",
+          "image": "Gift a twist 🎁🤯 — 3–4 wrapped books with your favorite twisty covers peeking out of the paper",
+          "desc": "Books with plot twists to gift the thriller lover in your life: shocking endings, twisty psychological suspense and book gift ideas for the holidays.",
+          "day": "2026-12-09"
+        },
+        {
+          "id": "tp20261206-3",
+          "title": "Bookish Christmas Tree Ideas: Decorate With Your Books",
+          "board": "Bookish Aesthetic",
+          "type": "Video pin — film yourself stacking a book tree (no watermark)",
+          "image": "My bookish Christmas tree 🎄📚 — first frame: a stack of books shaped like a tree with string lights",
+          "desc": "Bookish Christmas tree ideas: stack your books into a tree, add lights and make your shelf festive. Easy bookish holiday decor for book lovers.",
+          "day": "2026-12-11"
+        }
+      ]
     }
   ]
 }
